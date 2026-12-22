@@ -34,8 +34,7 @@ Fonts	Space Grotesk and Inter (Google Fonts)
 Run Locally
 Clone the repository:
 bash
-git clone https://github.com/sriharithamanikandan/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/sriharithamanikandan/<repo-name>.
 
 An internet connection is needed for the Three.js library and Google Fonts. The 3D globe needs a browser with WebGL.
 
