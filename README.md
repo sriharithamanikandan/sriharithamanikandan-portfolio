@@ -1,54 +1,75 @@
 # sriharithamanikandan-portfolio
-Sri Haritha Manikandan | Portfolio
 
-An animated, single-page developer portfolio for Sri Haritha Manikandan, a third-year Computer Science and Engineering student at Muthayammal Engineering College, seeking Software Engineer and Web Development internships.
+ Hi, I'm Sri Haritha Manikandan 👋
 
-Built with plain HTML, CSS and JavaScript. No build step, no framework. Everything lives in one index.html.
+**Software Developer** | Third-year B.E. Computer Science and Engineering student at Muthayammal Engineering College (Autonomous), Dindigul, Tamil Nadu
 
-Features
-Terminal-style boot screen with a wipe reveal
-Hero with a 3D particle globe (Three.js), glowing portrait card and floating tech chips
-Dark and light themes with a one-click switch in the navbar
-Animated flowing-wave background and a mouse-follow spotlight
-Skills as flip cards with logos and category filters
-Four project cards, each with its own animation (fraud detection, K-Means clusters, budget bars, to-do checklist) and a details modal
-Internship cards with themed animations and a MERN flow diagram
-DNA double-helix education timeline
-Certifications section with a twinkling star background
-Robot assistant that answers questions about the portfolio, speaks replies with a browser voice, and flies to different sections
-One-click resume download
-Click-to-copy phone number and email
-Responsive layout and prefers-reduced-motion support
-Sections
+I build web applications and machine learning projects, and I'm looking for Software Engineer and Web Development internship opportunities.
 
-Home, About, Education, Skills, Projects, Experience (internships and certifications), Contact.
+## 🛠️ Tech Stack
 
-Tech Stack
-Area	Tools
-Markup and styling	HTML5, CSS3 (glassmorphism, keyframe animations)
-Logic	Vanilla JavaScript
-3D	Three.js (loaded from a CDN)
-Animations	Canvas 2D, SVG, CSS
-Voice	Web Speech API
-Fonts	Space Grotesk and Inter (Google Fonts)
-Run Locally
-Clone the repository:
-bash
-git clone https://github.com/sriharithamanikandan/<repo-name>.
+**Languages:** C, JavaScript, Python
+**Frontend:** HTML5, CSS3, React.js
+**Backend:** Node.js, Express.js
+**Database:** MongoDB, Supabase
+**Machine Learning:** Scikit-learn, Classification, Regression, K-Means Clustering
+**Tools:** Git, GitHub, Microsoft Excel
 
-An internet connection is needed for the Three.js library and Google Fonts. The 3D globe needs a browser with WebGL.
+![C](https://img.shields.io/badge/C-5C6BC0?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-Deploy
+## 🚀 Projects
 
-The site is a static page, so it works on any static host.
+**Fraud Detection Using Machine Learning**
+Detects fraudulent financial transactions in a highly imbalanced dataset (10,000 transactions, 1.51% fraud). Built with Python, Scikit-learn, SMOTE, Logistic Regression and Random Forest. Random Forest achieved 99.35% accuracy, 77.97% F1-score and 99.81% ROC-AUC.
 
-GitHub Pages: Settings, Pages, Deploy from a branch, main, / (root)
-Netlify: drag and drop the folder at app.netlify.com/drop, or connect this repository
-Notes
-The assistant is keyword-based and answers only from the details on this portfolio. It is not connected to an AI model.
-The voice used by the assistant depends on the voices installed on the visitor's device and browser.
-Contact
-LinkedIn: https://www.linkedin.com/in/sri-haritha-m-913086391/
-GitHub: https://github.com/sriharithamanikandan
+**Retail Data Analytics**
+Segments customers using online retail transaction data with data cleaning, exploratory data analysis and K-Means clustering.
 
-© Sri Haritha Manikandan
+**Personal Expense Monitoring & Budget Tracking System**
+Monitors personal expenses and tracks budgets.
+
+**To-Do List Application (MERN Stack)**
+A to-do list application built with MongoDB, Express.js, React.js and Node.js.
+
+## 💼 Experience
+
+**Full Stack Java Development Intern**, Emglitz Technology (1 month)
+Gained exposure to Java application development and frontend and backend development concepts.
+
+**MERN Stack Development Intern**, SparkEdu Tech (1 month)
+Gained exposure to MongoDB, Express.js, React.js and Node.js while exploring full-stack web application development.
+
+## 🎓 Education
+
+**B.E. Computer Science and Engineering**, Muthayammal Engineering College (Autonomous), 2024 – 2028 | CGPA: 7.79
+**HSC**, Vivekananda Vidyalaya Matric Higher Secondary School, 2023 – 2024 | 67.83%
+**SSLC**, Jayaraj Annapackiyam Matriculation School, 2021 – 2022 | 75.80%
+
+## 🏅 Certifications
+
+- Full Stack Java Development (Emglitz Technology)
+- MERN Stack Development (SparkEdu Tech)
+- Machine Learning Onramp, MathWorks (100% completion)
+- Problem Solving & Innovation, Wadhwani Foundation
+- Agent Fundamentals, Google Cloud Skills Boost
+
+## 📫 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sri-haritha-m-913086391/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sriharithamanikandan)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sriharithamanikandan@gmail.com)
+
+---
+
+⭐ Thanks for visiting my profile!
