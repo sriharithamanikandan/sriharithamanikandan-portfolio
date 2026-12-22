@@ -36,11 +36,6 @@ Clone the repository:
 bash
 git clone https://github.com/sriharithamanikandan/<repo-name>.git
 cd <repo-name>
-Open index.html in your browser, or serve it locally:
-bash
-python -m http.server 5500
-
-Then visit http://localhost:5500.
 
 An internet connection is needed for the Three.js library and Google Fonts. The 3D globe needs a browser with WebGL.
 
